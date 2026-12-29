@@ -17,6 +17,9 @@ SELECT
 FROM raw_weather
 WHERE temp_c IS NOT NULL;
 
+
+
+
 -- 2) GOLD: temperature vs the 10-year normal for the same calendar day, incl. the 14-day forecast
 DROP TABLE IF EXISTS gold_weather_daily;
 CREATE TABLE gold_weather_daily AS
