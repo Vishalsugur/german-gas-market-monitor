@@ -64,6 +64,8 @@ def storage_chart(s: pd.DataFrame):
     plt.close(fig)
 
 
+
+
 def scenario_chart(sc: pd.DataFrame):
     areas = [a for a in ("DE", "EU") if a in set(sc["area"])]
     if not areas:
